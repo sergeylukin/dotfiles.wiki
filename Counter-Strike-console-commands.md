@@ -38,7 +38,11 @@
 Improve performance:
 
 `net_graph 1/0` - show/hide game performance stats
+
 `cl_cmdrate 66`
+
 `cl_updaterate 66`
+
 `cl_interp 0`
+
 `cl_interp_ratio 2` (or 1 if Your connection to the Server is very stable)
