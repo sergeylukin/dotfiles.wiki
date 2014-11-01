@@ -1,4 +1,9 @@
+## General
+
 `sv_holiday_mode 0` - disable characters masks
+
+
+## Bots
 
 `bot_kick` - kick all bots
 
@@ -35,7 +40,7 @@
 `mp_autoteambalance 1/0` - enable/disable number of team members auto-control
 
 
-Improve performance:
+## Improve performance
 
 `net_graph 1/0` - show/hide game performance stats
 
