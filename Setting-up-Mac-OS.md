@@ -17,6 +17,9 @@ Go to `System Preferences` -> `Sharing`, check `Remote Login` checkbox
 - `Fn + Power Off/On` - show the restart/sleep/shutdown dialog
 - `Ctrl + Option + Command + 8` - invert colors on/off (this feature is off by default, enable it in System Preferences -> Keyboard -> Shortcuts -> Accessibility -> Invert Colors)
 - `Command + ,` - open app preferences
+- Minimize/Hide app - `Command + m`
+- Unminimize/Unhide app -  hold `Command` and press `TAB` as many times as it requires to select the app you need to unminimize in the apps switch panel, then hold `Option` and let go the `Command` key.
+
 
 ### Browsers (Firefox, Chrome, Opera)
 
