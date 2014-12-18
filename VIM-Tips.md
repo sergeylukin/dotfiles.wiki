@@ -49,4 +49,8 @@ paste value of buffer `c` in INSERT mode with `Ctrl + r` `c`
 
 ### Run macro only on matching lines
 
-This command will only run macro `m` for lines beginning with `_`: `:g/^_/norm @m`
+This command will only run macro `m` on lines the begin with `_`:
+
+```
+:g/^_/norm @m
+```
