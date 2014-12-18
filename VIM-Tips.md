@@ -71,7 +71,7 @@ Foo, Bar, Baz, Qux
 and you want to separate lines that have 2 commas from lines that have more than 2 commas. Here is how to do it:
 
 ```
-:g/^\([^,]\+,\)\{3\}/norm "Add
+:g/^\([^,]\+,\)\{3,\}/norm "Add
 ```
 
 Then go to the end of file or to another file and you can paste the lines with more than 2 commas using:
