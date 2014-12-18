@@ -45,4 +45,8 @@ Assuming you're in NORMAL mode and cursor is currently right before number `5`, 
 the buffer under name `a` by typing `"ayw`, then after moving cursor, let's say, right before number
 `3` you can save it in the buffer under name `b` with `"byw` (or `"byt<space>` etc.). Then you can
 multiply them and save result in buffer `c` by running following command: `let @c = @a * @b` and
-paste value of buffer `c` in INSERT mode with `Ctrl + r, c`
+paste value of buffer `c` in INSERT mode with `Ctrl + r` `c`
+
+### Run macro only on matching lines
+
+This command will only run macro `m` for lines beginning with `_`: `:g/^_/norm @m`
