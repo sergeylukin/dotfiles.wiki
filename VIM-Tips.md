@@ -54,3 +54,44 @@ This command will only run macro `m` on lines the begin with `_`:
 ```
 :g/^_/norm @m
 ```
+
+### Extract all lines with more than 2 commas
+
+Assuming following text:
+
+```
+Foo, Bar, Baz, Qux
+Foo, Bar, Baz
+Foo, Bar, Baz, Qux
+Foo, Bar, Baz, Qux
+Foo, Bar, Baz
+Foo, Bar, Baz, Qux
+```
+
+and you want to separate lines that have 2 commas from lines that have more than 2 commas. Here is how to do it:
+
+```
+:g/^\([^,]\+,\)\{3\}/norm "Add
+```
+
+Then go to the end of file or to another file and you can paste the lines with more than 2 commas using:
+
+```
+"Ap
+```
+
+### Delete `;` character if it appears in the end of the line
+
+Assuming following text:
+
+```
+Foo; bar;
+Foo bar
+Foo bar;
+```
+
+and need to remove `;` in the end of each line where it appears, this command will do it:
+
+```
+:g/;$/norm $x
+```
