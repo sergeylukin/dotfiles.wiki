@@ -1,3 +1,5 @@
+Just for reference, there are following OSes that should be working on 12mb of RAM: http://kolibrios.org, http://menuetos.net/, http://www.minix3.org/
+
 All handbooks can be found here: http://docs.freebsd.org/doc/
 Old releases of FreeBSD can be downloaded here: http://ftp-archive.freebsd.org/pub/FreeBSD-Archive/old-releases/
 
