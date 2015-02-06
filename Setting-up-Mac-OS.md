@@ -69,3 +69,7 @@ Go to `System Preferences` -> `Sharing`, check `Remote Login` checkbox
 - Unhide `~/Library` folder
 
   `chflags nohidden ~/Library`
+
+- Unhide dotfiles
+
+  `defaults write com.apple.finder AppleShowAllFiles -bool YES && killall Finder`
