@@ -21,6 +21,11 @@ Go to `System Preferences` -> `Sharing`, check `Remote Login` checkbox
 - Unminimize/Unhide app -  hold `Command` and press `TAB` as many times as it requires to select the app you need to unminimize in the apps switch panel, then hold `Option` and let go the `Command` key.
 
 
+### iTerm2
+
+- `Command + u` - toggle the background transparency
+
+
 ### Browsers (Firefox, Chrome, Opera)
 
 - `Command + L` - focus address bar
