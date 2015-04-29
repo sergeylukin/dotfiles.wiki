@@ -13,4 +13,4 @@ or from shell:
 
 ## Misc
 
-`Ctrl+D`: kick a connected client
+`Ctrl+D`: will list connected clients, kick a connected client by selecting it and press `ENTER`
