@@ -14,6 +14,7 @@ Just download the skin referenced in [this thread](http://www.sosuke.com/ezflash
 
 ### Resources
 
+- [Buy EZ-Flash on http://max-console.com](http://www.max-console.com/gba/24-ez4-ez-flash-iv-microsd-version-for-gba-nds-ndsl-max-support-32g-E_4_Card.html)
 - [EZ-Flash unofficial blog](http://ezflash4.tumblr.com)
 - [EZ-Flash official forum](http://www.sosuke.com/ezflash)
 - [ROMs](http://coolrom.com)
