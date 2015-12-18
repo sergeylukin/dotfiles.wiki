@@ -65,3 +65,23 @@ yum install xscreensaver
 Launch xscreensaver from app launcher and disable screensaver
 
 Go to `Dashboard` => `Apps` => `Utilities` => `Settings` => `Privacy` and disable auto screen lock
+
+#### Normalize all pictures position
+
+Install `jhead`
+
+```
+sudo yum install jhead
+```
+
+Change directory to where photos are kept
+
+```
+cd photos
+```
+
+Recursively auto rotate all photos
+
+```
+find . -name '*.jpg' -exec jhead -autorot {} \;
+```
