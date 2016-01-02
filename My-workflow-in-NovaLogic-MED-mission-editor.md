@@ -2,43 +2,71 @@
 
 ## 2D/3D modes
 
-## Tiles
+- `ENTER` to edit attributes of selected object(s)
+
+- `d` to switch between 2D/3D Wireframe views
+
+- `Ctrl + z` to undo move/rotate/delete
+
+- `Ctrl + y` to redo move/rotate/delete
 
 ## 2D mode only
 
 - `u` to unselect object(s)
 
-## 3D mode only
+- `Ctrl + r` resets zoom
 
-- `[` / `]` to select previous / next object
+- `z` moves camera to global center
 
-- `ENTER` to edit attributes of selected object(s)
+- `r` moves camera to globally centered zoomed out top view
 
-- `m` to move selected object(s)
+- `m` allows moving selected object(s)
 
-- `s` to hide selected object(s)
+- `s` hides selected object(s)
 
-- `SHIFT + s` to hide unselected object(s)
+- `SHIFT + s` hides all unselected object(s)
 
-- `a` to unhide all hidden objects
+- `a` unhides all hidden objects
+
+- `t` selects all objects of same type as last selected object
 
 - `g` to select all objects of same group as last selected object
 
-- `t` to select all objects of same type as last selected object
-
 - `w` to select Waypoint List of currently selected Waypoint
 
-- `d` to switch between 2D/3D Wireframe views
 
-- `r` to reset camera zoom and camera position
+## 3D mode only
 
-- `Ctrl + r` to reset camera position only
+- `[` / `]` selects previous / next object
 
-- `z` to reset zoom only
+- `Ctrl + r` or `s` moves camera to side East to West view (good for adjusting object's Z-axis alignment)
 
-- `Ctrl + z` to undo move/rotate/delete
+- `b` moves camera to side North to South view
 
-- `Ctrl + y` to redo move/rotate/delete
+- `z` resets zoom
+
+- `r` moves camera to zoomed out side view
+
+- `t` moves camera to top view (good for adjusting object's X/Y axes)
+
+- `x` shows/hides X (RED) and Y (BLUE) axes
+
+- `g` shows/hides ground wireframe
+
+- `c` shows/hides collision colors (red means object collides with the ground, blue means object is under the ground)
+
+## Tiles
+
+When one or more tile are selected, following keystrokes are available:
+
+- `SHIFT + RIGHT` - rotate 90deg Clockwise
+
+- `SHIFT + LEFT` - rotate 90deg Counter-clockwise
+
+- `Ctrl + SHIFT + RIGHT` - flip Horizontally
+
+- `Ctrl + SHIFT + LEFT` - flip Vertically
+
 
 # OS X + Windows Virtual Machine + Karabiner
 
