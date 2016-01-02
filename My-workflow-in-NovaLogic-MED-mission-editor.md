@@ -36,18 +36,18 @@ MED was only released for Windows OS.  I work with MED from Windows 7 virtual ma
 
 - `F6` to enable virtual NumPad and use following keys:
 
-  - `8` / `k` to move camera view UP / DOWN
+  - `8` / `k` to move camera view UP / DOWN (simulates NumPad's `8` and `2` keys on PC)
 
-  - `u` / `o` to move camera view LEFT / RIGHT
+  - `u` / `o` to move camera view LEFT / RIGHT (simulates NumPad's `4` and `6` keys on PC)
 
-  - `/` / `;` to zoom camera IN / OUT in both 2D and 3D modes
+  - `/` / `;` to zoom camera IN / OUT in both 2D and 3D modes (simulates NumPad's `+` and `-` on PC)
 
-- `Ctrl + UP` / `Ctrl + DOWN` to zoom camera IN / OUT while in 2D mode only
+- `Ctrl + UP` / `Ctrl + DOWN` to zoom camera IN / OUT while in 2D mode only (simulates `PgUp` and `PgDown` on PC)
 
-- `Ctrl + Enter` to toggle INSERT mode
+- `Ctrl + Enter` to toggle INSERT mode (simulates `Insert` key on PC)
 
-- `Ctrl + Delete` to delete selected object(s)
+- `Ctrl + Delete` to delete selected object(s) (simulates `Delete` key on PC)
 
-- `Fn + c` / `Fn + v` / `Fn + Shift + v` to copy / paste / paste with random heading (this one is useful when, say, creating a forest with randomly positioned bulks of trees)
+- `Fn + c` / `Fn + v` / `Fn + Shift + v` to copy / paste / paste with random heading (this one is useful when, say, creating a forest with randomly positioned bulks of trees) (simulates `Ctrl + c` / `Ctrl + v` / `Ctrl + Shift + v` on PC)
 
-- `Fn + RIGHT MOUSE CLICK` to center camera view on current cursor position
+- `Fn + RIGHT MOUSE BUTTON` to center camera view on cursor position (simulates `Ctrl + RMB` on PC)
