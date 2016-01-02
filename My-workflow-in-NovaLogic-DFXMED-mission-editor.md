@@ -1,6 +1,6 @@
 # Overview
 
-DFXMED is mission editor for NovaLogic FPS video games (Joint Operations and Delta Force series). It has all it takes to create custom single-player/co-operational mission or map for a multiplayer game. It is not the most intuitive program in the world, however, once you are familiar with the workflow you will be able to create complex 3D worlds with a great control over details.
+DFXMED is mission editor for NovaLogic FPS video games (Joint Operations and Delta Force series). It has all it takes to create custom single-player/co-operational mission or map for a multiplayer game. It is not the most intuitive program in the world, however, once you are familiar with the workflow you will be able to create complex 3D worlds with a great control over details. I was using DFXMED v2.60 while writing this guide.
 
 # Modes
 
@@ -14,7 +14,7 @@ You can also switch to 3D mode by either pressing `d` key or clicking on `3D Wir
 
 See all the keystrokes in the keystrokes list below for more details on what you can perform in each mode.
 
-# Frequently used keystrokes in DFXMED 2.6
+# Frequently used keystrokes
 
 Working efficiently in DFXMED is all about getting familiar with the keyboard shortcuts and optional combinations of keystrokes with mouse clicks/drags. Honestly the configuration is not intuitive enough to me and it's not possible to customize it so there is no other choice other than remembering all the keystrokes no matter how I hate them. I've collected all the keystrokes I find useful here so that I can get back to this list in the future.
 
