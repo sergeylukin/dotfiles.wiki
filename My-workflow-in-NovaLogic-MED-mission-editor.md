@@ -1,4 +1,6 @@
-# Default frequently used Keystrokes
+# Default frequently used keystrokes in DFXMED 2.6
+
+Working efficiently in DFXMED is all about getting familiar with the keyboard shortcuts and optional combinations of keystrokes with mouse clicks/drags. Honestly the configuration is not intuitive enough to me and it's not possible to customize it so there is no other choice other than remembering all the keystrokes no matter how I hate them. I've collected all the keystrokes I find useful here so that I can get back to this list in the future.
 
 ## 2D/3D modes
 
