@@ -10,6 +10,38 @@
 
 - `Ctrl + y` to redo move/rotate/delete
 
+- `UP` - move selected object(s) to the North just a touch (1/256 meter)
+
+  - `Ctrl + UP` - move selected object(s) to the North by 1 meter
+
+- `DOWN` - move selected object(s) to the South just a touch (1/256 meter)
+
+  - `Ctrl + DOWN` - move selected object(s) to the South by 1 meter
+
+- `LEFT` - move selected object(s) to the West just a touch (1/256 meter)
+
+  - `Ctrl + LEFT` - move selected object(s) to the West by 1 meter
+
+- `RIGHT` - move selected object(s) to the East just a touch (1/256 meter)
+
+  - `Ctrl + RIGHT` - move selected object(s) to the East by 1 meter
+
+- `SHIFT + UP` - move selected object(s) up to the skies just a touch (1/256 meter)
+
+  - `Ctrl + SHIFT + UP` - move selected object(s) up to the skies by 1 meter
+
+- `SHIFT + DOWN` - move selected object(s) down to the ground just a touch (1/256 meter)
+
+  - `Ctrl + SHIFT + DOWN` - move selected object(s) down to the ground by 1 meter
+
+- `SHIFT + LEFT` - rotate selected object(s) to the West by 1 deg
+
+  - `Ctrl + SHIFT + LEFT` - rotate selected object(s) to the West by 30 deg
+
+- `SHIFT + RIGHT` - rotate selected object(s) to the East by 1 deg
+
+  - `Ctrl + SHIFT + RIGHT` - rotate selected object(s) to the East by 30 deg
+
 ## 2D mode only
 
 - `u` to unselect object(s)
