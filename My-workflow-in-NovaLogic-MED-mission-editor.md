@@ -34,4 +34,10 @@ MED was only released for Windows OS.  I work with MED from Windows 7 virtual ma
 
 - `a` to unhide all hidden objects
 
+- `g` to select all objects of same group as last selected object
+
+- `t` to select all objects of same type as last selected object
+
+- `w` to select Waypoint List of currently selected Waypoint
+
 - `d` to switch between 2D/3D Wireframe views
