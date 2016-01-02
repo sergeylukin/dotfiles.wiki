@@ -16,6 +16,8 @@ MED was only released for Windows OS.  I work with MED from Windows 7 virtual ma
 
 - Press `Fn + c` / `Fn + v` / `Fn + Shift + v` to copy / paste / paste with random heading
 
+- Press `Fn + RIGHT MOUSE CLICK` to center camera view on current cursor position
+
 # Default frequently used Keystrokes
 
 - `u` to unselect object(s)
@@ -25,3 +27,5 @@ MED was only released for Windows OS.  I work with MED from Windows 7 virtual ma
 - `s` to hide selected object(s)
 
 - `a` to unhide all hidden objects
+
+- `d` to switch between 2D/3D Wireframe views
