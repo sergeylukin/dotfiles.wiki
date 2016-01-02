@@ -32,7 +32,7 @@
 
 # OS X + Windows Virtual Machine + Karabiner
 
-MED was only released for Windows OS.  I work with MED from Windows 7 virtual machine and because MED is extremely not configurable in terms of keys mapping and uses very PC-oriented key mapping and assumes user has numpad on their keyboard I had to remap some Mac's keystrokes within OS X with help of Karabiner to simulate PC keystrokes used in MED. I will attach my Karabiner profile configuration soon, for now here are the keystrokes I currently have set up (no need to worry if you have a PC and keyboard with NumPad):
+MED was only released for Windows OS.  I work with MED from Windows 7 virtual machine running inside OS X on Macbook Pro. Because MED is not configurable in terms of keys mapping and is very PC-oriented and also assumes user has NumPad attached to their keyboard I had to remap some Mac's keystrokes within OS X with help of Karabiner in order to simulate PC keystrokes used in MED. I will attach my Karabiner profile configuration soon, for now here are the keystrokes I currently have set up (no need to worry if you have a PC and keyboard with NumPad):
 
 - `F6` to enable virtual NumPad and use following keys:
 
