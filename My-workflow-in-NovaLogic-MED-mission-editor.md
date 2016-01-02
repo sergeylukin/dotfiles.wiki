@@ -1,6 +1,16 @@
 # Default frequently used Keystrokes
 
+## 2D/3D modes
+
+## Tiles
+
+## 2D mode only
+
 - `u` to unselect object(s)
+
+## 3D mode only
+
+- `[` / `]` to select previous / next object
 
 - `ENTER` to edit attributes of selected object(s)
 
