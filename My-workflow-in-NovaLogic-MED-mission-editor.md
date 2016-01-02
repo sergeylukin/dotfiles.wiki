@@ -8,7 +8,9 @@ MED was only released for Windows OS.  I work with MED from Windows 7 virtual ma
 
   - `u` / `o` to move camera view LEFT / RIGHT
 
-  - `Ctrl + UP` / `Ctrl + DOWN` to zoom camera IN / OUT
+  - `/` / `;` to zoom camera IN / OUT
+
+- `Ctrl + UP` / `Ctrl + DOWN` to zoom camera IN / OUT while in 2D mode
 
 - Press `Ctrl + Enter` to toggle INSERT mode
 
