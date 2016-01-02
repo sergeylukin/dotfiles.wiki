@@ -28,6 +28,8 @@ MED was only released for Windows OS.  I work with MED from Windows 7 virtual ma
 
 - `s` to hide selected object(s)
 
+- `SHIFT + s` to hide unselected object(s)
+
 - `a` to unhide all hidden objects
 
 - `d` to switch between 2D/3D Wireframe views
