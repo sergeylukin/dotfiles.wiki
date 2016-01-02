@@ -1,3 +1,19 @@
+# Overview
+
+DFXMED is mission editor for NovaLogic FPS video games (Joint Operations and Delta Force series). It has all it takes to create custom single-player/co-operational mission or map for a multiplayer game. It is not the most intuitive program in the world, however, once you are familiar with the workflow you will be able to create complex 3D worlds with a great control over details.
+
+# Modes
+
+One of the fundamentals in DFXMED is that it operates in one of 3 modes: insert mode, visual top view mode, and visual 3D mode.
+
+By default visual top view mode is active. In this mode you have access to the whole world from top view perspective with ability to hide/unhide/move around world objects like buildings/vehicles/players/decorations/etc.
+
+From top view mode you can switch to insert mode by pressing `Insert` key or right clicking anywhere on the main window and choosing `Insert mode` from the context menu. In insert mode you may left mouse button click anywhere to open a list of available objects. Once an object is chosen it will be placed on the map. From here you can continue adding objects or press `Insert` again to return to visual top view mode.
+
+You can also switch to 3D mode by either pressing `d` key or clicking on `3D Wireframe` button in the top panel. What you will see there depends on what objects you've selected before entering 3D mode. I highly recommend selecting as few objects as you need before switching to 3D mode because then you will only see 3D wireframe view of selected objects. Otherwise, you will enter 3D wireframe view of whole map including all objects which is hard to work with unless you know what you're doing. Select objects by left mouse button clicking on them in the visual top view mode. Each object left mouse button click adds it to selection or removes from selection if it was already selected. Return to visual top view mode by pressing `d` key again.
+
+See all the keystrokes in the keystrokes list below for more details on what you can perform in each mode.
+
 # Frequently used keystrokes in DFXMED 2.6
 
 Working efficiently in DFXMED is all about getting familiar with the keyboard shortcuts and optional combinations of keystrokes with mouse clicks/drags. Honestly the configuration is not intuitive enough to me and it's not possible to customize it so there is no other choice other than remembering all the keystrokes no matter how I hate them. I've collected all the keystrokes I find useful here so that I can get back to this list in the future.
@@ -47,6 +63,8 @@ Working efficiently in DFXMED is all about getting familiar with the keyboard sh
 - NumPad's `+` / `-` zoom camera IN / OUT
 
 ## 2D mode only
+
+- `LMB` adds object to selection if it's not selected yet or removes from selection if it's already selected
 
 - `u` to unselect object(s)
 
