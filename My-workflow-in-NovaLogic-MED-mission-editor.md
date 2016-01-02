@@ -1,25 +1,3 @@
-# OS X + Windows Virtual Machine + Karabiner
-
-MED was only released for Windows OS.  I work with MED from Windows 7 virtual machine and because MED is extremely not configurable in terms of keys mapping and uses very PC oriented and assumes user has numpad on their keyboard I had to remap some keystrokes from OS X with help of Karabiner. I will attach my Karabiner profile configuration soon, for now here are the keystrokes I currently have set up:
-
-- `F6` to enable virtual NumPad and use following keys:
-
-  - `8` / `k` to move camera view UP / DOWN
-
-  - `u` / `o` to move camera view LEFT / RIGHT
-
-  - `/` / `;` to zoom camera IN / OUT in both 2D and 3D modes
-
-- `Ctrl + UP` / `Ctrl + DOWN` to zoom camera IN / OUT while in 2D mode only
-
-- `Ctrl + Enter` to toggle INSERT mode
-
-- `Ctrl + Delete` to delete selected object(s)
-
-- `Fn + c` / `Fn + v` / `Fn + Shift + v` to copy / paste / paste with random heading (this one is useful when, say, creating a forest with randomly positioned bulks of trees)
-
-- `Fn + RIGHT MOUSE CLICK` to center camera view on current cursor position
-
 # Default frequently used Keystrokes
 
 - `u` to unselect object(s)
@@ -51,3 +29,25 @@ MED was only released for Windows OS.  I work with MED from Windows 7 virtual ma
 - `Ctrl + z` to undo move/rotate/delete
 
 - `Ctrl + y` to redo move/rotate/delete
+
+# OS X + Windows Virtual Machine + Karabiner
+
+MED was only released for Windows OS.  I work with MED from Windows 7 virtual machine and because MED is extremely not configurable in terms of keys mapping and uses very PC-oriented key mapping and assumes user has numpad on their keyboard I had to remap some Mac's keystrokes within OS X with help of Karabiner to simulate PC keystrokes used in MED. I will attach my Karabiner profile configuration soon, for now here are the keystrokes I currently have set up (no need to worry if you have a PC and keyboard with NumPad):
+
+- `F6` to enable virtual NumPad and use following keys:
+
+  - `8` / `k` to move camera view UP / DOWN
+
+  - `u` / `o` to move camera view LEFT / RIGHT
+
+  - `/` / `;` to zoom camera IN / OUT in both 2D and 3D modes
+
+- `Ctrl + UP` / `Ctrl + DOWN` to zoom camera IN / OUT while in 2D mode only
+
+- `Ctrl + Enter` to toggle INSERT mode
+
+- `Ctrl + Delete` to delete selected object(s)
+
+- `Fn + c` / `Fn + v` / `Fn + Shift + v` to copy / paste / paste with random heading (this one is useful when, say, creating a forest with randomly positioned bulks of trees)
+
+- `Fn + RIGHT MOUSE CLICK` to center camera view on current cursor position
