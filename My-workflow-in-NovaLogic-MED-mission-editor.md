@@ -46,6 +46,8 @@ MED was only released for Windows OS.  I work with MED from Windows 7 virtual ma
 
 - `Ctrl + r` to reset camera position only
 
+- `z` to reset zoom only
+
 - `Ctrl + z` to undo move/rotate/delete
 
 - `Ctrl + y` to redo move/rotate/delete
