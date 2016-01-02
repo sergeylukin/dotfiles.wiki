@@ -50,8 +50,6 @@ Working efficiently in DFXMED is all about getting familiar with the keyboard sh
 
 - `u` to unselect object(s)
 
-- `Ctrl + r` resets zoom
-
 - `z` moves camera to global center
 
 - `r` resets zoom and moves camera to global center (i.e. perfect top overview)
