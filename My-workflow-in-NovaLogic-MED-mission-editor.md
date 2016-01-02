@@ -30,9 +30,9 @@
 
 - `t` selects all objects of same type as last selected object
 
-- `g` to select all objects of same group as last selected object
+- `g` selects all objects of same group as last selected object
 
-- `w` to select Waypoint List of currently selected Waypoint
+- `w` selects Waypoint List of currently selected Waypoint
 
 
 ## 3D mode only
