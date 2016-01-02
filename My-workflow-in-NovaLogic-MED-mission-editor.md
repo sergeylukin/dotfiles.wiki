@@ -45,15 +45,15 @@
 
 - `z` resets zoom
 
-- `r` moves camera to zoomed out side view
+- `r` resets zoom and moves camera to side East to West view
 
-- `t` moves camera to top view (good for adjusting object's X/Y axes)
+- `t` moves camera to top South to North view (good for adjusting object's X/Y axes)
 
 - `x` shows/hides X (RED) and Y (BLUE) axes
 
 - `g` shows/hides ground wireframe
 
-- `c` shows/hides collision colors (red means object collides with the ground, blue means object is under the ground)
+- `c` shows/hides collision highlight (red highlight means object collides with the ground while blue highlight means object is under the ground)
 
 ## Tiles
 
@@ -87,5 +87,7 @@ MED was only released for Windows OS.  I work with MED from Windows 7 virtual ma
 - `Ctrl + Delete` to delete selected object(s) (simulates `Delete` key on PC)
 
 - `Fn + c` / `Fn + v` / `Fn + Shift + v` to copy / paste / paste with random heading (this one is useful when, say, creating a forest with randomly positioned bulks of trees) (simulates `Ctrl + c` / `Ctrl + v` / `Ctrl + Shift + v` on PC)
+
+- `Fn + z` / `Fn + y` to undo / redo (move, rotate, delete)
 
 - `Fn + RIGHT MOUSE BUTTON` to center camera view on cursor position (simulates `Ctrl + RMB` on PC)
