@@ -71,21 +71,29 @@
 
 - `[` / `]` selects previous / next object
 
-- `Ctrl + r` or `s` moves camera to side East to West view (good for adjusting object's Z-axis alignment)
+- `t` moves camera to top South to North view (good for adjusting object's X/Y axes)
+
+  - `Ctrl + t` moves camera to top view without changing camera direction
+
+- `s` moves camera to side East to West view (good for adjusting object's Z-axis alignment)
+
+  - `Ctrl + s` moves camera to side view without changing camera direction
 
 - `b` moves camera to side North to South view
+
+  - `Ctrl + b` moves camera to North to South view without changing the height of camera view
 
 - `z` resets zoom
 
 - `r` resets zoom and moves camera to side East to West view
-
-- `t` moves camera to top South to North view (good for adjusting object's X/Y axes)
 
 - `x` shows/hides X (RED) and Y (BLUE) axes
 
 - `g` shows/hides ground wireframe
 
 - `c` shows/hides collision highlight (red highlight means object collides with the ground while blue highlight means object is under the ground)
+
+- `a` selects all objects
 
 ## Tiles
 
