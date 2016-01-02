@@ -137,9 +137,9 @@ MED was only released for Windows OS.  I work with MED from Windows 7 virtual ma
 
 - `F6` to enable virtual NumPad and use following keys:
 
-  - `8` / `k` to move camera view UP / DOWN (simulates NumPad's `8` and `2` keys on PC)
+  - `8` / `k` to simulate NumPad's `8` and `2` keys on PC
 
-  - `u` / `o` to move camera view LEFT / RIGHT (simulates NumPad's `4` and `6` keys on PC)
+  - `u` / `o` to simulate NumPad's `4` and `6` keys on PC
 
   - `/` / `;` to zoom camera IN / OUT in both 2D and 3D modes (simulates NumPad's `+` and `-` on PC)
 
