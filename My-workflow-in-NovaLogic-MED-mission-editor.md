@@ -18,7 +18,7 @@
 
 - `z` moves camera to global center
 
-- `r` moves camera to globally centered zoomed out top view
+- `r` resets zoom and moves camera to global center (i.e. perfect top overview)
 
 - `m` allows moving selected object(s)
 
