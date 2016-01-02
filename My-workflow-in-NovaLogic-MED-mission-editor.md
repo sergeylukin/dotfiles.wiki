@@ -42,6 +42,8 @@
 
   - `Ctrl + SHIFT + RIGHT` - rotate selected object(s) to the East by 30 deg
 
+- `+` / `-` zoom camera IN / OUT
+
 ## 2D mode only
 
 - `u` to unselect object(s)
@@ -68,6 +70,15 @@
 
 - `Ctrl + RMB` centers camera view on cursor position
 
+- `Ctrl + c` / `Ctrl + v` / `Ctrl + SHIFT + v` to copy / paste / paste with random heading (random heading is useful when, say, creating a forest with randomly positioned bulks of trees)
+
+- `Insert` to toggle INSERT mode
+
+- `Delete` to delete selected object(s)
+
+- `8` / `2` NumPad's keys move camera view to the North / South
+
+- `4` / `6` NumPad's keys move camera view to the West / East
 
 ## 3D mode only
 
@@ -101,6 +112,10 @@
 
 - `Ctrl + RMB drag` - rotate camera Horizontally/Vertically
 
+- `4` / `6` NumPad's keys rotate camera Horizontally
+
+- `8` / `2` NumPad's keys rotate camera Vertically
+
 - `SHIFT + RMB horizontal drag` - zoom in / out
 
 ## Tiles
@@ -128,12 +143,6 @@ MED was only released for Windows OS.  I work with MED from Windows 7 virtual ma
 
   - `/` / `;` to zoom camera IN / OUT in both 2D and 3D modes (simulates NumPad's `+` and `-` on PC)
 
-- `Ctrl + UP` / `Ctrl + DOWN` to zoom camera IN / OUT while in 2D mode only (simulates `PgUp` and `PgDown` on PC)
+- `Ctrl + Enter` to toggle INSERT mode in 2D view (simulates `Insert` key on PC)
 
-- `Ctrl + Enter` to toggle INSERT mode (simulates `Insert` key on PC)
-
-- `Ctrl + Delete` to delete selected object(s) (simulates `Delete` key on PC)
-
-- `Fn + c` / `Fn + v` / `Fn + Shift + v` to copy / paste / paste with random heading (this one is useful when, say, creating a forest with randomly positioned bulks of trees) (simulates `Ctrl + c` / `Ctrl + v` / `Ctrl + Shift + v` on PC)
-
-- `Fn + z` / `Fn + y` to undo / redo (move, rotate, delete)
+- `Ctrl + Delete` to delete selected object(s) in 2D view (simulates `Delete` key on PC)
