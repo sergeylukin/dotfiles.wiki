@@ -1,0 +1,3 @@
+# OS X + Windows Virtual Machine + Karabiner
+
+MED was only released for Windows OS.  I work with MED from Windows 7 virtual machine and because MED is extremely not configurable in terms of keys mapping and uses very PC oriented and assumes user has numpad on their keyboard I had to remap some keystrokes from OS X with help of Karabiner. I will attach my Karabiner profile configuration soon, for now here are the keystrokes I currently have set up:
