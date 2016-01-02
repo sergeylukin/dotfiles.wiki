@@ -1,3 +1,27 @@
 # OS X + Windows Virtual Machine + Karabiner
 
 MED was only released for Windows OS.  I work with MED from Windows 7 virtual machine and because MED is extremely not configurable in terms of keys mapping and uses very PC oriented and assumes user has numpad on their keyboard I had to remap some keystrokes from OS X with help of Karabiner. I will attach my Karabiner profile configuration soon, for now here are the keystrokes I currently have set up:
+
+- Press `F6` to enable virtual NumPad and use following keys:
+
+  - `8` / `k` to move camera view UP / DOWN
+
+  - `u` / `o` to move camera view LEFT / RIGHT
+
+  - `Ctrl + UP` / `Ctrl + DOWN` to zoom camera IN / OUT
+
+- Press `Ctrl + Enter` to toggle INSERT mode
+
+- Press `Ctrl + Delete` to delete selected object(s)
+
+- Press `Fn + c` / `Fn + v` / `Fn + Shift + v` to copy / paste / paste with random heading
+
+# Default frequently used Keystrokes
+
+- `u` to unselect object(s)
+
+- `m` to move selected object(s)
+
+- `s` to hide selected object(s)
+
+- `a` to unhide all hidden objects
