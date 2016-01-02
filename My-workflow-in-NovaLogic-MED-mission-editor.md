@@ -24,6 +24,8 @@ MED was only released for Windows OS.  I work with MED from Windows 7 virtual ma
 
 - `u` to unselect object(s)
 
+- `ENTER` to edit attributes of selected object(s)
+
 - `m` to move selected object(s)
 
 - `s` to hide selected object(s)
