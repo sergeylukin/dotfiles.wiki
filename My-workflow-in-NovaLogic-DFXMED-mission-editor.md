@@ -44,7 +44,7 @@ Working efficiently in DFXMED is all about getting familiar with the keyboard sh
 
   - `Ctrl + SHIFT + RIGHT` - rotate selected object(s) to the East by 30 deg
 
-- `+` / `-` zoom camera IN / OUT
+- NumPad's `+` / NumPad's `-` zoom camera IN / OUT
 
 ## 2D mode only
 
