@@ -66,6 +66,8 @@
 
 - `w` selects Waypoint List of currently selected Waypoint
 
+- `Ctrl + RMB` centers camera view on cursor position
+
 
 ## 3D mode only
 
@@ -94,6 +96,12 @@
 - `c` shows/hides collision highlight (red highlight means object collides with the ground while blue highlight means object is under the ground)
 
 - `a` selects all objects
+
+- `Ctrl + LMB drag` - move camera in X/Y direction
+
+- `Ctrl + RMB drag` - rotate camera Horizontally/Vertically
+
+- `SHIFT + RMB horizontal drag` - zoom in / out
 
 ## Tiles
 
@@ -129,5 +137,3 @@ MED was only released for Windows OS.  I work with MED from Windows 7 virtual ma
 - `Fn + c` / `Fn + v` / `Fn + Shift + v` to copy / paste / paste with random heading (this one is useful when, say, creating a forest with randomly positioned bulks of trees) (simulates `Ctrl + c` / `Ctrl + v` / `Ctrl + Shift + v` on PC)
 
 - `Fn + z` / `Fn + y` to undo / redo (move, rotate, delete)
-
-- `Fn + RIGHT MOUSE BUTTON` to center camera view on cursor position (simulates `Ctrl + RMB` on PC)
