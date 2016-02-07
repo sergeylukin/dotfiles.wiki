@@ -8,6 +8,7 @@
 - `Fn + Cmd + Left/Right` - go back and forth between code reference jumps (which is done by holding `Cmd` and left clicking on a reference in the code)
 - `Shift + Cmd + o` - search for header files
 - `Option + Drag element in Storyboard` - create fresh copy of element
+- `Fn + drag element from Storyboard to ViewController` - assign connection between gui element and Controller method
 
 ## Simulator
 
