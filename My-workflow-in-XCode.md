@@ -5,6 +5,15 @@
 - `Cmd + Enter` - switch to Standard editor. Useful when switching from Assistance editor
 - `Fn + Cmd + Up/Down` - switch between `*.h` / `*.m` related files
 
+## Simulator
+
+Change simulator scale with following shortcuts:
+
+- 100% scale use `CTRL+1` or `CMD+1`
+- 75% scale use `CTRL+2` or `CMD+2`
+- 50% scale use `CTRL+3` or `CMD+3`
+- 33% scale use `CTRL+4` or `CMD+4`
+- 25% scale use `CTRL+5` or `CMD+5`
 
 ## Objective-C stuff I wouldn't remember
 
