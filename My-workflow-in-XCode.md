@@ -10,7 +10,7 @@
 
 ### Methods call
 
-Square brackets send messages. In square brackets there may be 2 entities separated by a space. Basically, the left one is a `to`, the right one is `the message`. So `[Calculator alloc]` basically sends message `alloc` to class `Calculator` (make sure you have it imported with `#import "Calculator.h"` or similar). As far as I'm concerned this may be replaced with `Calculator.alloc` but am not sure atm, will update this message when I get more on this.
+Square brackets send messages (call methods?). In square brackets there may be 2 entities separated by a space. Basically, the left one is a `to`, the right one is `the message`. So `[Calculator alloc]` basically sends message `alloc` to class `Calculator` (make sure you have it imported with `#import "Calculator.h"` or similar). As far as I'm concerned this may be replaced with `Calculator.alloc` which looks so much more appealing to me but am not sure if that's correct format atm, will update this message when I get more on this.
 
 ### Initialization
 
