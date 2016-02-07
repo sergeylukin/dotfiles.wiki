@@ -2,6 +2,7 @@
 
 - `Cmd + 0` - hide/show navigation panel (left)
 - `Fn + Cmd + 0` - hide/show attributes panel (right)
+- `Cmd + r` - build and run simulator
 - `Cmd + Enter` - switch to Standard editor. Useful when switching from Assistance editor
 - `Fn + Cmd + Up/Down` - switch between `*.h` / `*.m` related files
 - `Fn + Cmd + Left/Right` - go back and forth between code reference jumps (which is done by holding `Cmd` and left clicking on a reference in the code)
