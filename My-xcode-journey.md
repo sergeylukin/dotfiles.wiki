@@ -29,7 +29,7 @@ Square brackets send messages (call methods?). In square brackets there may be 2
 Some examples:
 
 ```
-NSString myString = "foo bar";
+NSString myString = @"foo bar";
 double myDouble = [myString doubleValue]; // or double myDouble = myString.doubleValue;
 ```
 
