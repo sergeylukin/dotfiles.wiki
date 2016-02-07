@@ -63,6 +63,15 @@ self.value = NSNumber.numberWithDouble:result;
 
 as `.` is used to call getters or setters of properties but not to call methods.
 
+These are identical:
+
+```
+double myVal = self.value.doubleValue;
+double myVal = [self.value doubleValue];
+```
+
+Did you notice that square brackets are more universal than `.` access? It can be used to call both properties getters / setters and other methods.
+
 ### Initialization
 
 Say we have class `Calculator` and we want to instantiate it. We'd write this crypt: `[[Calculator alloc] init]`
