@@ -19,7 +19,30 @@ Change simulator scale with following shortcuts:
 
 ### Methods call
 
-Square brackets send messages (call methods?). In square brackets there may be 2 entities separated by a space. Basically, the left one is a `to`, the right one is `the message`. So `[Calculator alloc]` basically sends message `alloc` to class `Calculator` (make sure you have it imported with `#import "Calculator.h"` or similar). As far as I'm concerned this may be replaced with `Calculator.alloc` which looks so much more appealing to me but am not sure if that's correct format atm, will update this message when I get more on this.
+Square brackets send messages (call methods?). In square brackets there may be 2 entities separated by a space. Basically, the left one is a `to`, the right one is `the message`. Please note that square brackets "calls" can be nested.
+
+Some examples:
+
+```
+NSString myString = "foo bar";
+double myDouble = [myString doubleValue]; // or double myDouble = myString.doubleValue;
+```
+
+That's simple one. `myString` is a variable that has a string value, so in order to convert it to a double we call method `doubleValue` on `myString`;
+
+Now let's take a look at a horribly complicated one:
+
+```
+[self.calculator addNumber:[NSNumber numberWithDouble:myDouble]];
+```
+
+What the heck is going here the first time I said to myself when saw this syntax. Well, will try to explain to myself now. We have to calls here, one is calling static method `numberWithDouble` with parameter `myDouble` on `NSNumber` class and another one is passing the resulting value of first call as a parameter to call method `addNumber` on some object that was instantiated in instance property `calculator`. Huh, I hope I got it at least 50% right. Anyways, here is how that would look like in JS with same objects/variables/methods/parameters names:
+
+```
+this.calculator.addNumber(NSNumber.numberWithDouble(myDouble))
+```
+
+I haven't seen much of Objective-C code yet but I hope nesting calls like that is not a default practice among Objective-C community and breaking such inlines into multiple lines is preferred.
 
 ### Initialization
 
