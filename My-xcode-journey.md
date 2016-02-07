@@ -84,11 +84,11 @@ id favorite = [favorites objectAtIndex:1];
 id favorite = favorites[1];
 ```
 
+Is there anyone who might prefer the first one? I don't think so, but knowing what first one does actually helps to understand how the language works.
+
 ### id
 
 `id` is a generic pointer type that can be a pointer to any object
-
-Is there anyone who likes the first one? I don't think so, but knowing what first one does actually helps to understand how the language works.
 
 ### Initialization
 
