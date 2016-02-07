@@ -97,6 +97,8 @@ Why alloc and why init? That's how it is, `alloc` is the first thing to do, whic
 
 ### Literal arrays/strings/etc
 
-Literal String - `@"foo bar"`
+Literal String - `@"foo bar";`
 
-Literal Array - `@[@"foo", @"bar"]`
+Literal Array - `@[@"foo", @"bar"];`
+
+Literal mutable Array - `[@[@"foo", @"bar"] mutableCopy];` basically we first create immutable array and then call `mutableCopy` method on that. I guess this snippet was the first time when I liked the way methods are called in Objective-C lol.
