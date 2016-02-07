@@ -21,7 +21,7 @@ Change simulator scale with following shortcuts:
 
 ### Methods call
 
-Square brackets send messages (call methods?). In square brackets there may be 2 entities separated by a space. Basically, the left one is a `to`, the right one is `the message`. Please note that square brackets "calls" can be nested.
+Square brackets send messages (call methods?). In square brackets there may be 2 entities separated by a space. Basically, the left one is a `to` or `the Object or the Class`, the right one is `the message` or `the method to call`. Square brackets "calls" can be nested.
 
 Some examples:
 
@@ -30,7 +30,7 @@ NSString myString = "foo bar";
 double myDouble = [myString doubleValue]; // or double myDouble = myString.doubleValue;
 ```
 
-That's simple one. `myString` is a variable that has a string value, so in order to convert it to a double we call method `doubleValue` on `myString`;
+That's simple one. `myString` is a variable that has a string value, so in order to convert it to a double we call getter method of `doubleValue` property on Object `myString`;
 
 Now let's take a look at a horribly complicated one:
 
@@ -45,6 +45,23 @@ this.calculator.addNumber(NSNumber.numberWithDouble(myDouble))
 ```
 
 I haven't seen much of Objective-C code yet but I hope nesting calls like that is not a default practice among Objective-C community and breaking such inlines into multiple lines is preferred.
+
+Interesting findings.
+
+These are equal:
+
+```
+self.value = [NSNumber numberWithDouble:result];
+[self setValue:[NSNumber numberWithDouble:result]];
+```
+
+however this one is not correct:
+
+```
+self.value = NSNumber.numberWithDouble:result;
+```
+
+as `.` is used to call getters or setters of properties but not to call methods.
 
 ### Initialization
 
