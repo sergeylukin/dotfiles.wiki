@@ -88,7 +88,7 @@ Is there anyone who might prefer the first one? I don't think so, but knowing wh
 
 ### id
 
-`id` is a generic pointer type that can be a pointer to any object
+`id` is a generic pointer type that can be a pointer to any object. In pure English? No strong typing. Assign any object to a variable. Example: `id myObj = [[MyClass alloc] init];` note that in this case we could better do by `MyClass myObj = [[MyClass alloc] init];` because we know exactly what type of object is returned, but in case we wouldn't know, we could use `id` and call it a day.
 
 ### Initialization
 
