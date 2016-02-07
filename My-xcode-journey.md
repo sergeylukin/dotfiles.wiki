@@ -75,6 +75,17 @@ double myVal = [self.value doubleValue];
 
 Did you notice that square brackets are more universal than `.` access? It can be used to call both properties getters / setters and other methods.
 
+### Arrays
+
+You can fetch value by index from an array with one of following methods:
+
+```
+id favorite = [favorites objectAtIndex:1];
+id favorite = favorites[1];
+```
+
+Is there anyone who likes the first one? I don't think so, but knowing what first one does actually helps to understand how the language works.
+
 ### Initialization
 
 Say we have class `Calculator` and we want to instantiate it. We'd write this crypt: `[[Calculator alloc] init]`
