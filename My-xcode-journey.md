@@ -94,3 +94,9 @@ Is there anyone who might prefer the first one? I don't think so, but knowing wh
 
 Say we have class `Calculator` and we want to instantiate it. We'd write this crypt: `[[Calculator alloc] init]`
 Why alloc and why init? That's how it is, `alloc` is the first thing to do, which allocates memory, and `init` is the second thing to do, which sets up Class Instance I guess. What am I doing here, I miss sane programming languages so much.
+
+### Literal arrays/strings/etc
+
+Literal String - `@"foo bar"`
+
+Literal Array - `@[@"foo", @"bar"]`
