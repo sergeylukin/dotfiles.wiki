@@ -101,4 +101,4 @@ Literal String - `@"foo bar";`
 
 Literal Array - `@[@"foo", @"bar"];`
 
-Literal mutable Array - `[@[@"foo", @"bar"] mutableCopy];` basically we first create immutable array and then call `mutableCopy` method on that. I guess this snippet was the first time when I liked the way methods are called in Objective-C lol.
+Literal mutable Array - `[@[@"foo", @"bar"] mutableCopy];` basically we first create immutable array and then call `mutableCopy` method on that to get a mutable array. I guess this snippet was the first time when I liked the Objective-C syntax for calling methods lol.
