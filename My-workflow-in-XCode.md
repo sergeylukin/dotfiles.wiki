@@ -15,4 +15,4 @@ Square brackets send messages (call methods?). In square brackets there may be 2
 ### Initialization
 
 Say we have class `Calculator` and we want to instantiate it. We'd write this crypt: `[[Calculator alloc] init]`
-Why alloc and why init? That's how it is, `alloc` is the first thing to do, which allocates memory, and `init` is the second thing to do, which initializes the Object I guess. What am I doing here, I miss sane programming languages so much.
+Why alloc and why init? That's how it is, `alloc` is the first thing to do, which allocates memory, and `init` is the second thing to do, which sets up Class Instance I guess. What am I doing here, I miss sane programming languages so much.
