@@ -9,3 +9,5 @@ https://github.com/css-modules/css-modules/issues/40
 https://github.com/css-modules/css-modules/issues/54
 
 https://github.com/css-modules/css-modules/issues/33
+
+https://github.com/css-modules/css-modules/issues/80
