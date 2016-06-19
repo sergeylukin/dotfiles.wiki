@@ -10,6 +10,10 @@ Ironically, a portion of inspiration for F-117A shape design was taken from semi
 
 Using computer modeling, aircraft designers were able to create a design with practically no RCS. The combination of its shape and RAM give the F-117A an RCS of between 0.01 square meters and 0.001 square meters, depending on the radar. This is roughly the same RCS as a small bird or insect.
 
+The way I understand it (I'm not mathematician or aircraft designer or anything of that sort) radar works by sending pulses and "recognizing" a plane when pulse strikes a vertical material and reflects back to radar so F-117A stays stealthy because it's shape consists of surfaces that are tilted at least 30 degrees away from vertical so radar signals are bounced upward or downward. Same happens with look-down radar except for when it is at 30 or whatever degrees required to be above F-117A to reflect the signal back to radar which probably shouldn't happen a lot which makes F-117A relatively stealthy for radar.
+
+F-117A is painted in black because it was intended to fly at nights so that the risk of being detected would be even lower.
+
 The decision to produce the F-117A was made after combat experience in the Vietnam War when increasingly sophisticated Soviet surface-to-air missiles (SAMs) downed heavy bombers. In 1978 a contract was awarded to Lockheed Advanced Development Projects, popularly known as the Skunk Works.
 
 In April 1990, two F-117A aircraft were flown into Nellis Air Force Base, Nevada, arriving during daylight and publicly displayed to a crowd of tens of thousands.
