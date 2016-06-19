@@ -28,7 +28,8 @@ The F-117A fleet was based at Tonopah Test Range Airport, Nevada where it served
 
 The F-117 has been used several times in war. Its first mission was during the United States invasion of Panama in 1989. During that invasion two F-117A Nighthawks dropped two bombs on Rio Hato airfield.
 
-During the Gulf War in 1991, the F-117A flew approximately 1,300 sorties and scored direct hits on 1,600 high-value targets in Iraq. It all started at 00:20 on 17th of January, 1991 when multiple waves of F-117As were deploying bombs on targets in Baghdad, Iraq. Find more details in [unclassified account of accomplishments during operations "DESERT SHIELD" and "DESERT STORM"](http://nsarchive.gwu.edu/NSAEBB/NSAEBB39/document9.pdf)
+During the Gulf War in 1991, the F-117A flew approximately 1,300 sorties and scored direct hits on 1,600 high-value targets in Iraq. It all started at 00:20 on 17th of January, 1991 when multiple waves of F-117As were deploying bombs on targets in Baghdad, Iraq. Find more details in [unclassified account of accomplishments during operations "DESERT SHIELD" and "DESERT STORM"](http://nsarchive.gwu.edu/NSAEBB/NSAEBB39/document9.pdf).
+Some interesting video recordings about F-117A participation in Gulf War are: https://www.youtube.com/watch?v=TsncQ6O4wYw and https://www.youtube.com/watch?v=HMV_0iTk1qs
 
 One F-117 was lost to enemy action. It was shot down during a mission against the Army of Yugoslavia on 27 March 1999, during Operation Allied Force by SA-3s launched from a Yugoslav version of the Soviet Isayev S-125 "Neva" (NATO name SA-3 "Goa") anti-aircraft missile system. The troops spotted the aircraft on radar when its bomb-bay doors opened, raising its radar signature. The wreckage of shot down F-117A is now on display in Belgrade, Yugoslavia.
 
