@@ -4,6 +4,8 @@ This is my study on "F-117A NIGHTHAWK STEALTH FIGHTER 2.0" video game released i
 
 ## History
 
+Watch this interesting film about F-117A: https://www.youtube.com/watch?v=eXJjPU_oX04
+
 The decision to produce the F-117A was made on 1 November 1978, and a contract was awarded to Lockheed Advanced Development Projects, popularly known as the Skunk Works.
 
 In April 1990, two F-117A aircraft were flown into Nellis Air Force Base, Nevada, arriving during daylight and publicly displayed to a crowd of tens of thousands.
