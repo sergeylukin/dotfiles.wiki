@@ -1,0 +1,49 @@
+## Preface
+
+This is my study on "F-117A NIGHTHAWK STEALTH FIGHTER 2.0" video game released in January 2, 1991 and purchased by me from [GOG.com](https://www.gog.com/game/f117a_nighthawk_stealth_fighter_20) in June, 2016. As a kid, I was dreaming about playing this game seriously and knowing everything about it so now when I own the copy and original manual I will document everything I learn about it along the way in this document.
+
+## History
+
+The decision to produce the F-117A was made on 1 November 1978, and a contract was awarded to Lockheed Advanced Development Projects, popularly known as the Skunk Works.
+
+In April 1990, two F-117A aircraft were flown into Nellis Air Force Base, Nevada, arriving during daylight and publicly displayed to a crowd of tens of thousands.
+
+The operational aircraft was officially designated "F-117A". Most modern U.S. military aircraft use post-1962 designations in which the designation "F" is usually an air-to-air fighter, "B" is usually a bomber, "A" is usually a ground-attack aircraft, etc.
+
+The F-117A is primarily an ground-attack aircraft. A televised documentary quoted a senior member of the F-117A development team as saying that the top-notch USAF fighter pilots required to fly the new aircraft were more easily attracted to an aircraft with an "F" designation for fighter, as opposed to a bomber ("B") or attack ("A") designation.
+
+It is believed that F-117A is what was thought to be called "F-19" throughout the 1980s before it was publicly revealed in 1988.
+
+The Lockheed F-117A Nighthawk is a single-seat, twin-engine stealth attack aircraft that was developed by Lockheed's secretive Skunk Works division and operated by the United States Air Force (USAF). The F-117A was based on the Have Blue technology demonstrator, and was the first operational aircraft to be designed around stealth technology. The maiden flight of the Nighthawk took place in 1981 and the aircraft achieved initial operating capability status in 1983. The Nighthawk was shrouded in secrecy until it was revealed in 1988.
+
+The U.S. Air Force retired the F-117A on 22 April 2008, primarily due to the fielding of the [F-22 Raptor](https://en.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor). Sixty-four F-117As were built, 59 of which were production versions with the other five being demonstrators/prototypes.
+
+F-117A lacks afterburners (which injects additional fuel into the jet pipe to increase thrust and is required for air-to-air combat) since it was designed to be a bomber.
+
+F-117A carries no radar which lowers emissions and cross-section. Whether it carries any radar detection equipment is classified.
+
+F-117A is limited to subsonic speeds and has lower engine thrust than most air-to-air fighters due to design considerations related to stealthiness.
+
+The F-117A fleet was based at Tonopah Test Range Airport, Nevada where it served under the 4450th Tactical Group. Most personnel and their families lived in Las Vegas.
+
+The F-117 has been used several times in war. Its first mission was during the United States invasion of Panama in 1989. During that invasion two F-117A Nighthawks dropped two bombs on Rio Hato airfield.
+
+During the Gulf War in 1991, the F-117A flew approximately 1,300 sorties and scored direct hits on 1,600 high-value targets in Iraq. It all started at 00:20 on 17th of January, 1991 when multiple waves of F-117As were deploying bombs on targets in Baghdad, Iraq. Find more details in [unclassified account of accomplishments during operations "DESERT SHIELD" and "DESERT STORM"](http://nsarchive.gwu.edu/NSAEBB/NSAEBB39/document9.pdf)
+
+One F-117 was lost to enemy action. It was shot down during a mission against the Army of Yugoslavia on 27 March 1999, during Operation Allied Force by SA-3s launched from a Yugoslav version of the Soviet Isayev S-125 "Neva" (NATO name SA-3 "Goa") anti-aircraft missile system. The troops spotted the aircraft on radar when its bomb-bay doors opened, raising its radar signature. The wreckage of shot down F-117A is now on display in Belgrade, Yugoslavia.
+
+## Glossary
+
+- `RCS` - Radar cross-section. RCS is a measure of how detectable an object is with a radar. A larger RCS indicates that an object is more easily detected.
+
+- `LGB` - Laser guided bomb
+
+- `RAM` - Radar-Absorbing Material
+
+- `SAM` - [surface-to-air missile](https://en.wikipedia.org/wiki/Surface-to-air_missile)
+
+## Resources
+
+- http://www.pbs.org/wgbh/pages/frontline/gulf/weapons/stealth.html
+
+- https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk
