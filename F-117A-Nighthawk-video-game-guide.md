@@ -6,7 +6,9 @@ This is my study on "F-117A NIGHTHAWK STEALTH FIGHTER 2.0" video game released i
 
 Watch this interesting film about F-117A: https://www.youtube.com/watch?v=eXJjPU_oX04
 
-The decision to produce the F-117A was made on 1 November 1978, and a contract was awarded to Lockheed Advanced Development Projects, popularly known as the Skunk Works.
+Ironically, a portion of inspiration for F-117A shape design was taken from seminal paper written by Soviet mathematician, Pyotr Ufimtsev, and published in the journal of the Moscow Institute for Radio Engineering in 1964 which in turn was based on theoretical work published by the German physicist Arnold Sommerfeld. Here is the article: http://nsarchive.gwu.edu/NSAEBB/NSAEBB443/docs/area51_10a.PDF
+
+The decision to produce the F-117A was made after combat experience in the Vietnam War when increasingly sophisticated Soviet surface-to-air missiles (SAMs) downed heavy bombers. In 1978 a contract was awarded to Lockheed Advanced Development Projects, popularly known as the Skunk Works.
 
 In April 1990, two F-117A aircraft were flown into Nellis Air Force Base, Nevada, arriving during daylight and publicly displayed to a crowd of tens of thousands.
 
