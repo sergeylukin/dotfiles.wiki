@@ -112,7 +112,7 @@ Strangely enough, there is one functionality during the training mission that I'
 
 ## Radars
 
-There are 2 types of enemy radars in this game: Pulse (dotted arcs) and Doppler (solid arcs). Additionally there are AWACS (airborne early warning and control)
+There are 2 types of enemy radars in this game: Pulse (dotted arcs) and Doppler (solid arcs). Additionally there are AWACS and ground searches, both represented by expanding circles. Aircraft radars and ground tracking radars are short arcs.
 
 
 ## Guide
