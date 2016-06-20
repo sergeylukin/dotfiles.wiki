@@ -53,6 +53,8 @@ One F-117 was lost to enemy action. It was shot down during a mission against th
 
 - `SAM` - [surface-to-air missile](https://en.wikipedia.org/wiki/Surface-to-air_missile)
 
+- `AWAC` - airborne early warning and control, an airplane equipped with radar and flying on high altitude, scans the area and may be a real trouble for enemy fighter pilots
+
 ## Resources
 
 - http://www.pbs.org/wgbh/pages/frontline/gulf/weapons/stealth.html
@@ -107,6 +109,10 @@ Strangely enough, there is one functionality during the training mission that I'
 
 - Press `OPTION + j / k / l / i` - teleports player few kilometers in the left / down / right / up directions during the training missions. I use this to fast forward the training. Pretty neat.
 
+
+## Radars
+
+There are 2 types of enemy radars in this game: Pulse (dotted arcs) and Doppler (solid arcs). Additionally there are AWACS (airborne early warning and control)
 
 
 ## Guide
