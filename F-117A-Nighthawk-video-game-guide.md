@@ -111,4 +111,14 @@ Strangely enough, there is one functionality during the training mission that I'
 
 ## Guide
 
-Here I will write a small guide of what to press and when from the initial take off to the final landing / eject.
+Assuming you've passed the briefing and weapon selection.
+
+- If taking off from aircraft carrier, press `0` to activate catapult,  increase throttle by pressing `SHIFT +` and release catapult by pressing `0` once again
+
+- If taking off from aerodrome just increase the throttle by pressing `SHIFT +`
+
+- Once reached 200 knots, pull down by pressing down arrow key
+
+- Activate autopilot by pressing `7`
+
+- to be continued...
