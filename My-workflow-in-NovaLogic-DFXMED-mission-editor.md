@@ -153,7 +153,7 @@ When one or more tile are selected, following keystrokes are available:
 
 # OS X + Windows Virtual Machine + Karabiner
 
-DFXMED was only released for Windows OS.  I work with DFXMED from Windows 7 virtual machine running inside OS X on Macbook Pro. Because DFXMED is not configurable in terms of keys mapping and is very PC-oriented and also assumes user has NumPad attached to their keyboard I had to remap some Mac's keystrokes within OS X with help of Karabiner in order to simulate PC keystrokes used in DFXMED. I will attach my Karabiner profile configuration soon, for now here are the keystrokes I currently have set up (no need to worry if you have a PC and keyboard with NumPad):
+DFXMED was only released for Windows OS.  I work with DFXMED from Windows 7 virtual machine running inside OS X on Macbook Pro. Because DFXMED is not configurable in terms of keys mapping and is very PC-oriented and also assumes user has NumPad attached to their keyboard I had to remap some Mac's keystrokes within OS X with help of Karabiner in order to simulate PC keystrokes used in DFXMED. Here are the keystrokes I currently have set up (no need to worry if you have a PC and keyboard with NumPad):
 
 - `F6` to enable virtual NumPad and use following keys:
 
@@ -166,3 +166,23 @@ DFXMED was only released for Windows OS.  I work with DFXMED from Windows 7 virt
 - `Ctrl + Enter` to toggle INSERT mode in 2D view (simulates `Insert` key on PC)
 
 - `Ctrl + Delete` to delete selected object(s) in 2D view (simulates `Delete` key on PC)
+
+And here is the import script for the Karabiner:
+
+```
+#!/bin/sh
+
+cli=/Applications/Karabiner.app/Contents/Library/bin/karabiner
+
+$cli set remap.command_r_delete_to_forward_delete 1
+/bin/echo -n .
+$cli set remap.controlL2fn 1
+/bin/echo -n .
+$cli set remap.f6_to_virtual_numlock 1
+/bin/echo -n .
+$cli set remap.fn2controlL 1
+/bin/echo -n .
+$cli set remap.fnReturn2shiftLinsert 1
+/bin/echo -n .
+/bin/echo
+```
