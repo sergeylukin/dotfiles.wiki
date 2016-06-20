@@ -55,6 +55,12 @@ One F-117 was lost to enemy action. It was shot down during a mission against th
 
 - `AWAC` - airborne early warning and control, an airplane equipped with radar and flying on high altitude, scans the area and may be a real trouble for enemy fighter pilots
 
+- `EMV` - Electromagnetic Visibility
+
+- `EGR` - Enemy ground-based radar
+
+- `EAR` - Enemy aircraft radar
+
 ## Resources
 
 - http://www.pbs.org/wgbh/pages/frontline/gulf/weapons/stealth.html
@@ -113,6 +119,27 @@ Strangely enough, there is one functionality during the training mission that I'
 ## Radars
 
 There are 2 types of enemy radars in this game: Pulse (dotted arcs) and Doppler (solid arcs). Additionally there are AWACS and ground searches, both represented by expanding circles. Aircraft radars and ground tracking radars are short arcs.
+
+
+## Missiles
+
+When the Missile Proximity Klaxon sounds, you should drop a chaff cartridge (press `2`) against radar missiles when `RAD` light is on or flare cartridge (press `1`) against IR missiles when `IR` light is on. Or, as a last resort option, attempt some maneuvering. Enemy fired missiles can be seen on left tactical display (press `F3` to toggle between tactical and satelite displays) as a small color-coded lines - radar missiles are yellow and IR missiles are red.
+
+Additionally, a decoy can be launched by pressing `5`. That will lure everything for several seconds.
+
+Also, a ECM jammer against radar missiles (press `4`) can be used as well as IR jammer (press `3`) against IR missiles. After turning on a jammer, change course, or you may be followed by that missile again (if that missile is advanced enough to pass through jammers).
+
+If radar missile was fired on you, you can avoid it by lowering the EMV. Following increases the EMV:
+
+- higher altitude
+
+- higher speed
+
+- opened bay doors
+
+- lower gear
+
+- use of jammers
 
 
 ## Guide
