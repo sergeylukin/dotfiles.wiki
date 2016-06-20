@@ -58,3 +58,57 @@ One F-117 was lost to enemy action. It was shot down during a mission against th
 - http://www.pbs.org/wgbh/pages/frontline/gulf/weapons/stealth.html
 
 - https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk
+
+## Controls
+
+Here I will keep my list of keystrokes.
+
+## OS X Controls overrides
+
+I'm running `F-117A NIGHTHAWK STEALTH FIGHTER 2.0` on Windows 7 via OS X Parallels on MacBook Pro. My keyboard doesn't have numeric keypad as well as `PageUp`/`PageDown`/`Delete` buttons. Because these buttons are used in the game I have to remap some keystrokes to mimic those. I'm using a tool called `Karabiner`. And here is import source for the profile I'm using:
+
+```
+#!/bin/sh
+
+cli=/Applications/Karabiner.app/Contents/Library/bin/karabiner
+
+$cli set remap.backslash2delete_retain_shiftbackslash 1
+/bin/echo -n .
+$cli set remap.controlL2fn 1
+/bin/echo -n .
+$cli set remap.fn2controlL 1
+/bin/echo -n .
+$cli set remap.old_style_fn_keypad 1
+/bin/echo -n .
+$cli set remap.optionR_arrow2PgUpDnHomeEnd 1
+/bin/echo -n .
+$cli set remap.uk_section2hash 1
+/bin/echo -n .
+/bin/echo
+```
+
+Here are the mappings:
+
+- where `Delete` is required to be pressed, I press `\`
+
+- where `Numpad 2` is required to be pressed, I press `CTRL + k`
+
+- where `Numpad 4` is required to be pressed, I press `CTRL + u`
+
+- where `Numpad 6` is required to be pressed, I press `CTRL + o`
+
+- where `Numpad 8` is required to be pressed, I press `CTRL + 8`
+
+- where `Numpad 3` is required to be pressed, I press `CTRL + l`
+
+- where `Numpad 9` is required to be pressed, I press `CTRL + 9`
+
+Strangely enough, there is one functionality during the training mission that I've accidentally noticed while configuring the keyboard mapping but haven't found any reference about it in the manual:
+
+- Press `OPTION + j / k / l / i` - teleports player few kilometers in the left / down / right / up directions during the training missions. I use this to fast forward the training. Pretty neat.
+
+
+
+## Guide
+
+Here I will write a small guide of what to press and when from the initial take off to the final landing / eject.
