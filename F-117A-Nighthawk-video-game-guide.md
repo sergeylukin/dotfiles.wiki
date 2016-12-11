@@ -115,6 +115,69 @@ Strangely enough, there is one functionality during the training mission that I'
 
 - Press `OPTION + j / k / l / i` - teleports player few kilometers in the left / down / right / up directions during the training missions. I use this to fast forward the training. Pretty neat.
 
+Since OS X Sierra, Karabiner won't work and so it's replacement Karabiner-Elements is used. However, because Karabiner-Elements doesn't support multiple keys press combinations, like `ROption + Up` for example, another tool called `Hammerspoon` is required. Fortunately, both tools support readable text configuration files. Here is my Karabiner-Elements configuration file snippet `~/.karabiner.d/configuration/karabiner.json`:
+
+```
+{
+    "profiles": [
+        {
+            "devices": [],
+            "fn_function_keys": {
+                "f1": "vk_consumer_brightness_down",
+                "f10": "mute",
+                "f11": "volume_down",
+                "f12": "volume_up",
+                "f2": "vk_consumer_brightness_up",
+                "f3": "vk_mission_control",
+                "f4": "vk_launchpad",
+                "f5": "vk_consumer_illumination_down",
+                "f6": "vk_consumer_illumination_up",
+                "f7": "vk_consumer_previous",
+                "f8": "vk_consumer_play",
+                "f9": "vk_consumer_next"
+            },
+            "name": "F-117A",
+            "selected": true,
+            "simple_modifications": {
+                "backslash": "delete_forward",
+                "f17": "home",
+                "f18": "end",
+                "fn": "left_control",
+                "grave_accent_and_tilde": "non_us_backslash",
+                "left_control": "fn",
+                "non_us_backslash": "grave_accent_and_tilde"
+            }
+        }
+    ]
+}
+```
+
+and here is the contents of `~/.hammerspoon/init.lua`:
+
+```
+-- PC Style Home/End Key Behavior
+-- Set "Home" to "F17" and "End" to "F18" via karabiner-elements
+HomeKey = function()
+hs.eventtap.keyStroke({'ctrl'}, 'a')
+end
+
+ShiftHomeKey = function()
+hs.eventtap.keyStroke({'ctrl', 'shift'}, 'a')
+end
+
+EndKey = function()
+hs.eventtap.keyStroke({'ctrl'}, 'e')
+end
+
+ShiftEndKey = function()
+hs.eventtap.keyStroke({'ctrl', 'shift'}, 'e')
+end
+
+hs.hotkey.bind({}, "F17", HomeKey, {}, {})
+hs.hotkey.bind({'shift'}, "F17", ShiftHomeKey, {}, {})
+hs.hotkey.bind({}, "F18", EndKey, {}, {})
+hs.hotkey.bind({'shift'}, "F18", ShiftEndKey, {}, {})
+```
 
 ## Radars
 
