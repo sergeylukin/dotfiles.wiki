@@ -37,6 +37,10 @@ Go to `System Preferences` -> `Sharing`, check `Remote Login` checkbox
 - `Shift + Command + d` - Go to Desktop
 - `Shift + Command + u` - Go to Utilities
 
+### Open / Save dialog
+
+- `Shift + Command + .` - show / hide hidden files
+
 ### App Store
 
 - `Command + f` - focus search input
