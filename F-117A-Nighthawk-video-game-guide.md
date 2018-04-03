@@ -71,7 +71,7 @@ One F-117 was lost to enemy action. It was shot down during a mission against th
 
 I'm running `F-117A NIGHTHAWK STEALTH FIGHTER 2.0` on Windows 7 via OS X Parallels on MacBook Pro. My keyboard doesn't have numeric keypad as well as `PageUp`/`PageDown`/`Delete` buttons. Because these buttons are used in the game I have to remap some keystrokes to mimic those. I'm using a tool called [Karabiner](https://pqrs.org/osx/karabiner/index.html). And [here is the source of the Karabiner profile for F-117A game](https://gist.github.com/sergeylukin/17daa0dc1fdf0c1f3906737fd4453b1b)
 
-Here are the mappings:
+Here are the mappings used in the configuration above:
 
 - where `Delete` is required to be pressed, I press `\`
 
