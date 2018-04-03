@@ -1,8 +1,12 @@
+![F-117A NIGHTHAWK STEALTH FIGHTER 2.0](https://upload.wikimedia.org/wikipedia/en/f/f9/Night_Hawk_-_F-117A_Stealth_Fighter_2.0.png)
+
 ## Preface
 
 This is my study on "F-117A NIGHTHAWK STEALTH FIGHTER 2.0" video game released in January 2, 1991 and purchased by me from [GOG.com](https://www.gog.com/game/f117a_nighthawk_stealth_fighter_20) in June, 2016. As a kid, back in middle 90s, I was dreaming about playing this game seriously and knowing everything about it so now when I grew up and own the copy of the game and finished secretly printing 180 pages of the original manual in the office I can enjoy the legendary classic. The manual is very long and detailed so I decided to write my own guide containing just what I found to be most interesting and useful information required to get started with the game with some of my own additions and links to external resources.
 
 ## History
+
+![](https://upload.wikimedia.org/wikipedia/commons/0/06/F117_Schematics.jpg)
 
 Ironically, a portion of inspiration for F-117A shape design was taken from [seminal paper written by Soviet mathematician, Pyotr Ufimtsev](http://nsarchive.gwu.edu/NSAEBB/NSAEBB443/docs/area51_10a.PDF), and published in the journal of the Moscow Institute for Radio Engineering in 1964 which in turn was based on theoretical work published by the German physicist Arnold Sommerfeld.
 
@@ -128,6 +132,8 @@ If radar missile was fired on you, you can avoid it by lowering the EMV. Followi
 
 
 ## Getting Started
+
+![](https://images-2.gog.com/05f111f7c77b3e2d80b92f6ce720cddb28c9c880701d4b4f415b8fd9cdcece49_product_card_screenshot_600_2x.jpg)
 
 Assuming you've passed the briefing and weapon selection.
 
