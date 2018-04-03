@@ -146,3 +146,5 @@ Assuming you've passed the briefing and weapon selection.
 - Activate autopilot by pressing `7`
 
 - to be continued...
+
+![](https://images-2.gog.com/c1087ab68aedbd078867ef53a827c437a326fdb1a22967f4ee7b4d335f812900_product_card_screenshot_600_2x.jpg)
