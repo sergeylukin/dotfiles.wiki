@@ -18,9 +18,9 @@ The decision to produce the F-117A was made after combat experience in the Vietn
 
 In April 1990, two F-117A aircraft were flown into Nellis Air Force Base, Nevada, arriving during daylight and publicly displayed to a crowd of tens of thousands.
 
-The operational aircraft was officially designated "F-117A". Most modern U.S. military aircraft use post-1962 designations in which the designation "F" is usually an air-to-air fighter, "B" is usually a bomber, "A" is usually a ground-attack aircraft, etc.
+Most modern U.S. military aircraft use post-1962 designations in which the designation "F" is usually an air-to-air fighter, "B" is usually a bomber, "A" is usually a ground-attack aircraft, etc.
 
-The F-117A is primarily an ground-attack aircraft. A televised documentary quoted a senior member of the F-117A development team as saying that the top-notch USAF fighter pilots required to fly the new aircraft were more easily attracted to an aircraft with an "F" designation for fighter, as opposed to a bomber ("B") or attack ("A") designation.
+Ironically, although F-117A is primarily an ground-attack aircraft and was designed to be a bomber, it doesn't contain a "B" letter in the name. A televised documentary quoted a senior member of the F-117A development team as saying that the top-notch USAF fighter pilots required to fly the new aircraft were more easily attracted to an aircraft with an "F" designation for fighter, as opposed to a bomber ("B") or attack ("A") designation.
 
 It is believed that F-117A is what was thought to be called "F-19" throughout the 1980s before it was publicly revealed in 1988.
 
