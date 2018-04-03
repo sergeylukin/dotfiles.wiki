@@ -6,9 +6,9 @@ This is my study on "F-117A NIGHTHAWK STEALTH FIGHTER 2.0" video game released i
 
 Watch this interesting film about F-117A: https://www.youtube.com/watch?v=eXJjPU_oX04
 
-Ironically, a portion of inspiration for F-117A shape design was taken from seminal paper written by Soviet mathematician, Pyotr Ufimtsev, and published in the journal of the Moscow Institute for Radio Engineering in 1964 which in turn was based on theoretical work published by the German physicist Arnold Sommerfeld. Here is the article: http://nsarchive.gwu.edu/NSAEBB/NSAEBB443/docs/area51_10a.PDF
+Ironically, a portion of inspiration for F-117A shape design was taken from [seminal paper written by Soviet mathematician, Pyotr Ufimtsev](http://nsarchive.gwu.edu/NSAEBB/NSAEBB443/docs/area51_10a.PDF), and published in the journal of the Moscow Institute for Radio Engineering in 1964 which in turn was based on theoretical work published by the German physicist Arnold Sommerfeld.
 
-Using computer modeling, aircraft designers were able to create a design with practically no RCS. The combination of its shape and RAM give the F-117A an RCS of between 0.01 square meters and 0.001 square meters, depending on the radar. This is roughly the same RCS as a small bird or insect.
+Using computer modeling, aircraft designers were able to create a design with practically no [RCS](https://www.globalsecurity.org/military/world/stealth-aircraft-rcs.htm). The combination of its shape and [RAM](https://en.wikipedia.org/wiki/Radiation-absorbent_material) give the F-117A an RCS of between 0.01 square meters and 0.001 square meters, depending on the radar. This is roughly the same RCS as a small bird or insect.
 
 The way I understand it (I'm not mathematician or aircraft designer or anything of that sort) radar works by sending pulses and "recognizing" a plane when pulse strikes a vertical material and reflects back to radar so F-117A stays stealthy because it's shape consists of surfaces that are tilted at least 30 degrees away from vertical so radar signals are bounced upward or downward. Same happens with look-down radar except for when it is at 30 or whatever degrees required to be above F-117A to reflect the signal back to radar which probably shouldn't happen a lot which makes F-117A relatively stealthy for radar.
 
