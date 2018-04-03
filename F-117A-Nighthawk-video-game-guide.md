@@ -4,8 +4,6 @@ This is my study on "F-117A NIGHTHAWK STEALTH FIGHTER 2.0" video game released i
 
 ## History
 
-Watch this interesting film about F-117A: https://www.youtube.com/watch?v=eXJjPU_oX04
-
 Ironically, a portion of inspiration for F-117A shape design was taken from [seminal paper written by Soviet mathematician, Pyotr Ufimtsev](http://nsarchive.gwu.edu/NSAEBB/NSAEBB443/docs/area51_10a.PDF), and published in the journal of the Moscow Institute for Radio Engineering in 1964 which in turn was based on theoretical work published by the German physicist Arnold Sommerfeld.
 
 Using computer modeling, aircraft designers were able to create a design with practically no [RCS](https://en.wikipedia.org/wiki/Radar_cross-section). The combination of its shape and [RAM](https://en.wikipedia.org/wiki/Radiation-absorbent_material) give the F-117A an RCS of between 0.01 square meters and 0.001 square meters, depending on the radar. This is roughly the same RCS as a small bird or insect.
