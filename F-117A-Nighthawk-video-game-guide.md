@@ -690,7 +690,7 @@ Strangely enough, there is one functionality during the training mission that I'
 
 - Press `OPTION + j / k / l / i` - teleports player few kilometers in the left / down / right / up directions during the training missions. I use this to fast forward the training. Pretty neat.
 
-## What you need to know before getting started
+## What you need to know
 
 ### Radars
 
