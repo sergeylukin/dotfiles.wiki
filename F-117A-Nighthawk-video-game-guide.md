@@ -73,7 +73,7 @@ Here I will keep my list of keystrokes.
 
 ## OS X Controls overrides
 
-I'm running `F-117A NIGHTHAWK STEALTH FIGHTER 2.0` on Windows 7 via OS X Parallels on MacBook Pro. My keyboard doesn't have numeric keypad as well as `PageUp`/`PageDown`/`Delete` buttons. Because these buttons are used in the game I have to remap some keystrokes to mimic those. I'm using a tool called `Karabiner`. And here is the source of the profile for F-117A game:
+I'm running `F-117A NIGHTHAWK STEALTH FIGHTER 2.0` on Windows 7 via OS X Parallels on MacBook Pro. My keyboard doesn't have numeric keypad as well as `PageUp`/`PageDown`/`Delete` buttons. Because these buttons are used in the game I have to remap some keystrokes to mimic those. I'm using a tool called [Karabiner](https://pqrs.org/osx/karabiner/index.html). And here is the source of the profile for F-117A game:
 
 ```json
 {
