@@ -690,12 +690,14 @@ Strangely enough, there is one functionality during the training mission that I'
 
 - Press `OPTION + j / k / l / i` - teleports player few kilometers in the left / down / right / up directions during the training missions. I use this to fast forward the training. Pretty neat.
 
-## Radars
+## What you need to know before getting started
+
+### Radars
 
 There are 2 types of enemy radars in this game: Pulse (dotted arcs) and Doppler (solid arcs). Additionally there are AWACS and ground searches, both represented by expanding circles. Aircraft radars and ground tracking radars are short arcs.
 
 
-## Missiles
+### Missiles
 
 When the Missile Proximity Klaxon sounds, you should drop a chaff cartridge (press `2`) against radar missiles when `RAD` light is on or flare cartridge (press `1`) against IR missiles when `IR` light is on. Or, as a last resort option, attempt some maneuvering. Enemy fired missiles can be seen on left tactical display (press `F3` to toggle between tactical and satelite displays) as a small color-coded lines - radar missiles are yellow and IR missiles are red.
 
@@ -716,7 +718,7 @@ If radar missile was fired on you, you can avoid it by lowering the EMV. Followi
 - use of jammers
 
 
-## Guide
+## Getting Started
 
 Assuming you've passed the briefing and weapon selection.
 
