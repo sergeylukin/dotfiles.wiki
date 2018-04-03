@@ -1,6 +1,6 @@
 ## Preface
 
-This is my study on "F-117A NIGHTHAWK STEALTH FIGHTER 2.0" video game released in January 2, 1991 and purchased by me from [GOG.com](https://www.gog.com/game/f117a_nighthawk_stealth_fighter_20) in June, 2016. As a kid, I was dreaming about playing this game seriously and knowing everything about it so now when I grew up and own the copy of the game when I finished secretly printing 180 pages of the original manual in the office I can enjoy the legendary classic and write about it along the way.
+This is my study on "F-117A NIGHTHAWK STEALTH FIGHTER 2.0" video game released in January 2, 1991 and purchased by me from [GOG.com](https://www.gog.com/game/f117a_nighthawk_stealth_fighter_20) in June, 2016. As a kid, I was dreaming about playing this game seriously and knowing everything about it so now when I grew up and own the copy of the game and finished secretly printing 180 pages of the original manual in the office I can enjoy the legendary classic and write about it along the way.
 
 ## History
 
