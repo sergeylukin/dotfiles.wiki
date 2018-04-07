@@ -195,7 +195,7 @@ Right MFD displays either one of data screens:
 
   - `N` - Aims forward camera at nearest target (any type) ahead
 
-**HUD** has three operating modes: **NAV** for navigation, **AIR** for aerial combat and **GND** for ground attacks. Tap `F2` to cycle through the three modes.
+**HUD** has three operating modes: **NAV** for navigation, **AIR** for aerial combat and **GND** for ground attacks. Tap `F2` to cycle through the three modes. Remember that HUD's mode affects what objects can be focused by camera.
 
 ### Start mission
 
@@ -213,7 +213,7 @@ Assuming you've passed the briefing and weapon selection.
 
 - `SHIFT + Z` accelerates time, `SHIFT + X` returns to normal time.
 
-- If in training mission, you can quickly move you plane around by pressing `ALT + h/j/k/u` and resupply/rearm by pressing `ALT + R`
+- If in training mission, you can quickly move your plane around by pressing `ALT + h/j/k/u` and resupply/rearm by pressing `ALT + R`
 
 - Retract landing gear by pressing `6`. Don't leave the gear down - high speeds can rip it off.
 
@@ -227,7 +227,7 @@ Assuming you've passed the briefing and weapon selection.
 
 - For stealth flight, fly between 500` and 1,000`, above 1k is too high. Minimum safe altitude is about 200`.
 
-- Activate autopilot by pressing `7`
+- Activate autopilot by pressing `7` if you don't want to control your plane manually before reaching next waypoint.
 
 - to be continued...
 
