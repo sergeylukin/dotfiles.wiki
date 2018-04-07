@@ -79,35 +79,31 @@ One F-117 was lost to enemy action. It was shot down during a mission against th
 
 ### OS X Controls overrides
 
-I'm running `F-117A NIGHTHAWK STEALTH FIGHTER 2.0` on Windows 7 via OS X Parallels on MacBook Pro. My keyboard doesn't have numeric keypad as well as `PageUp`/`PageDown`/`Delete` buttons. Because these buttons are used in the game I have to remap some keystrokes to mimic those. I'm using a tool called [Karabiner](https://pqrs.org/osx/karabiner/index.html). And [here is the source of the Karabiner profile for F-117A game](https://gist.github.com/sergeylukin/17daa0dc1fdf0c1f3906737fd4453b1b)
+I'm running `F-117A NIGHTHAWK STEALTH FIGHTER 2.0` on Windows 7 via OS X Parallels on MacBook Pro. My keyboard doesn't have numeric keypad as well as `PageUp`/`PageDown`/`Delete` buttons. Because these buttons are used in the game I have to remap some keystrokes to mimic those. I'm using a tool called [Karabiner](https://pqrs.org/osx/karabiner/index.html). And [here is the source of the Karabiner profile for F-117A game](https://gist.github.com/sergeylukin/17daa0dc1fdf0c1f3906737fd4453b1b) Basically the modifier key is `LEFT CTRL` which is mapped to `Fn`, so any combined keystrokes start with `Fn` in my case. 
 
 Here are the mappings used in the configuration above:
 
 - where `Delete` is required to be pressed, I press `\`
 
-- where `Numpad 2` is required to be pressed, I press `CTRL + ,`
+- where `Numpad 2` is required to be pressed, I press `Fn + ,`
 
-- where `Numpad 4` is required to be pressed, I press `CTRL + 4`
+- where `Numpad 4` is required to be pressed, I press `Fn + 4`
 
-- where `Numpad 6` is required to be pressed, I press `CTRL + l`
+- where `Numpad 6` is required to be pressed, I press `Fn + l`
 
-- where `Numpad 8` is required to be pressed, I press `CTRL + i`
+- where `Numpad 8` is required to be pressed, I press `Fn + i`
 
-- where `Numpad 3` is required to be pressed, I press `CTRL + .`
+- where `Numpad 3` is required to be pressed, I press `Fn + .`
 
-- where `Numpad 9` is required to be pressed, I press `CTRL + m`
+- where `Numpad 9` is required to be pressed, I press `Fn + m`
 
-- where `Home` is required to be pressed, I press `CTRL + left arrow`
+- where `Home` is required to be pressed, I press `Fn + left arrow`
 
-- where `End` is required to be pressed, I press `CTRL + right arrow`
+- where `End` is required to be pressed, I press `Fn + right arrow`
 
-- where `PgUp` is required to be pressed, I press `CTRL + up arrow`
+- where `PgUp` is required to be pressed, I press `Fn + up arrow`
 
-- where `PgDown` is required to be pressed, I press `CTRL + down arrow`
-
-Strangely enough, there is one functionality during the training mission that I've accidentally noticed while configuring the keyboard mapping but haven't found any reference about it in the manual:
-
-- Press `OPTION + j / k / l / i` - teleports player few kilometers in the left / down / right / up directions during the training missions. I use this to fast forward the training. Pretty neat.
+- where `PgDown` is required to be pressed, I press `Fn + down arrow`
 
 ## What you need to know
 
@@ -169,7 +165,7 @@ Cycle through different views with following keys:
 
   - `SHIFT + F6` - Invrs Tacti View
 
-Left MFD (Multi-functional display) displays either Satelite or Tactical (grid with icons) maps, press `F3` to toggle.
+Left MFD (Multi-functional display) displays either Satelite or Tactical (grid with icons) maps, press `F3` to toggle. Use Satelite screen for long-term flights and Tactical when shooting at targets.
 
 Right MFD displays either one of data screens:
 
@@ -177,11 +173,11 @@ Right MFD displays either one of data screens:
 
   - Select waypoint (`F7`) - A list of current **INS** and fuel bar. The black area at right represents fuel already consumed. The four color-coded bands in the middle represent the amount of fuel needed to reach each of the four waypoints. The final band on the left represents the amount of reserve fuel available.
 
-    In order to use extra fuel, cycle through weapons with `SPACE BAR` untill `EXTRA FUEL` is selected and press `ENTER`. Now selecting `F7` screen will display updated fuel status.
+    In order to use extra fuel, cycle through weapons with `SPACE BAR` until `EXTRA FUEL` is selected and press `ENTER`. Now selecting `F7` screen will display updated fuel status.
 
-  - Change waypoint (`F8`) - A list of the four **INS** waypoints, which you can change on the satelite/radar map (on the Left MFD)
+  - Change waypoint (`F8`) - A list of the four **INS** waypoints, which you can cycle through with `Keypad 3/9` (`Fn + o/.` in my OS X setup) and change their location on the satelite map (on the Left MFD) by pressing `Keypad 4/2/6/8` (`Fn + j/,/l/i` in my OS X setup)
 
-  - Reset waypoint (`SHIFT + F8`) - resets waypoints to the initial defaults
+  - Reset waypoints (`SHIFT + F8`) - resets waypoints to the initial defaults
 
   - Mission (`F10`) - A brief summary of your mission orders
 
