@@ -63,6 +63,8 @@ One F-117 was lost to enemy action. It was shot down during a mission against th
 
 - `EAR` - Enemy aircraft radar
 
+- `MFD` - Multi-functional display in the cockpit
+
 ## Resources
 
 - http://www.pbs.org/wgbh/pages/frontline/gulf/weapons/stealth.html
@@ -137,13 +139,51 @@ If radar missile was fired on you, you can avoid it by lowering the EMV. Followi
 
 ![](https://images-2.gog.com/05f111f7c77b3e2d80b92f6ce720cddb28c9c880701d4b4f415b8fd9cdcece49_product_card_screenshot_600_2x.jpg)
 
+During the briefing, map shows your takeoff point (T), your primary (P) and secondary (S) targets, and landing point (L).
+
+### Cockpit and HUD
+
+Left MFD (Multi-functional display) displays either of two map, press `F3` to toggle.
+
+Right MFD displays either one of data screens:
+
+  - Weapons (`F5`) - The weapons currently in your weapons bays
+
+  - Select waypoint (`F7`) - A list of current **INS**
+
+  - Change waypoint (`F8`) - A list of the four **INS** waypoints, which you can change on the satelite/radar map (on the Left MFD)
+
+  - Reset waypoint (`SHIFT + F8`) - resets waypoints to the initial defaults
+
+  - Mission (`F10`) - A brief summary of your mission orders
+
+..either camera of outside world when one of following keys is pressed:
+
+  - `/` - Aims the camera at the nearest standard target ahead
+
+  - `>` - Aims the camera at the nearest standard target behind
+
+  - `<` - Aims the camera at the nearest standard target to your right
+
+  - `M` - Aims the camera at the nearest standard target to your left
+
+  - `B` - Cycles through all standard targets in the current direction
+
+  - `N` - Aims forward camera at nearest target (any type) ahead
+
+**HUD** has three operating modes: **NAV** for navigation, **AIR** for aerial combat and **GND** for ground attacks. Tap `F2` to cycle through the three modes.
+
+### Start mission
+
 Assuming you've passed the briefing and weapon selection.
 
 - If taking off from aerodrome just increase the throttle by pressing `SHIFT +`, if taking off from aircraft carrier, press `0` to activate catapult,  increase throttle by pressing `SHIFT +` and release catapult by pressing `0` once again
 
+- If needed, `ALT + P` will pause the game
+
 - Once reached 200 knots, pull down by pressing down arrow key
 
-- If in training mission, you can quickly move you plane around by pressing `Alt` + `h/j/k/u`
+- If in training mission, you can quickly move you plane around by pressing `ALT + h/j/k/u` and resupply/rearm by pressing `ALT + R`
 
 - Activate autopilot by pressing `7`
 
