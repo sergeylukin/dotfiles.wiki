@@ -145,13 +145,39 @@ During the briefing, map shows your takeoff point (T), your primary (P) and seco
 
 ### Cockpit and HUD
 
+Cycle through different views with following keys:
+
+  - `SHIFT + /` - View Ahead
+
+  - `SHIFT + >` - View Rear
+
+  - `SHIFT + <` - View Left
+
+  - `SHIFT + M` - View Right
+
+  - `F1` - Cockpit view
+
+  - `SHIFT + F1` - Slot View
+
+  - `SHIFT + F2` - Chase View
+
+  - `SHIFT + F3` - Side View
+
+  - `SHIFT + F4` - Missile View
+
+  - `SHIFT + F5` - Tacti View
+
+  - `SHIFT + F6` - Invrs Tacti View
+
 Left MFD (Multi-functional display) displays either of two map, press `F3` to toggle.
 
 Right MFD displays either one of data screens:
 
   - Weapons (`F5`) - The weapons currently in your weapons bays
 
-  - Select waypoint (`F7`) - A list of current **INS**
+  - Select waypoint (`F7`) - A list of current **INS** and fuel bar. The black area at right represents fuel already consumed. The four color-coded bands in the middle represent the amount of fuel needed to reach each of the four waypoints. The final band on the left represents the amount of reserve fuel available.
+
+    In order to use extra fuel, cycle through weapons with `SPACE BAR` untill `EXTRA FUEL` is selected and press `ENTER`. Now selecting `F7` screen will display updated fuel status.
 
   - Change waypoint (`F8`) - A list of the four **INS** waypoints, which you can change on the satelite/radar map (on the Left MFD)
 
@@ -189,9 +215,21 @@ Assuming you've passed the briefing and weapon selection.
 
 - If needed, `ALT + P` will pause the game
 
+- `SHIFT + Z` accelerates time, `SHIFT + X` returns to normal time.
+
 - If in training mission, you can quickly move you plane around by pressing `ALT + h/j/k/u` and resupply/rearm by pressing `ALT + R`
 
 - Retract landing gear by pressing `6`. Don't leave the gear down - high speeds can rip it off.
+
+- Retract flaps by pressing `9`. You no longer need extra lift.
+
+- Don't chase gauges, instead wait a few seconds after you roll left/right, pitch up/down, change the throttle, the flaps or the brakes to see the result.
+
+- In order to fly straight, make sure the Flight Path Indicator on the right side of the HUD rests on the horizon.
+
+- Fly on course. Look at the heading scale across the top of your HUD, find the INS cursor (the small bright triangle above the top) and turn toward it. When turning left/right, release the stick when the bank angle is about 45.
+
+- For stealth flight, fly between 500` and 1,000`, above 1k is too high. Minimum safe altitude is about 200`.
 
 - Activate autopilot by pressing `7`
 
