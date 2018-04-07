@@ -139,11 +139,11 @@ If radar missile was fired on you, you can avoid it by lowering the EMV. Followi
 
 Assuming you've passed the briefing and weapon selection.
 
-- If taking off from aircraft carrier, press `0` to activate catapult,  increase throttle by pressing `SHIFT +` and release catapult by pressing `0` once again
-
-- If taking off from aerodrome just increase the throttle by pressing `SHIFT +`
+- If taking off from aerodrome just increase the throttle by pressing `SHIFT +`, if taking off from aircraft carrier, press `0` to activate catapult,  increase throttle by pressing `SHIFT +` and release catapult by pressing `0` once again
 
 - Once reached 200 knots, pull down by pressing down arrow key
+
+- If in training mission, you can quickly move you plane around by pressing `Alt` + `h/j/k/u`
 
 - Activate autopilot by pressing `7`
 
