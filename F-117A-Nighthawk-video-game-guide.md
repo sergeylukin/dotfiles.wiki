@@ -169,7 +169,7 @@ Cycle through different views with following keys:
 
   - `SHIFT + F6` - Invrs Tacti View
 
-Left MFD (Multi-functional display) displays either of two map, press `F3` to toggle.
+Left MFD (Multi-functional display) displays either Satelite or Tactical (grid with icons) maps, press `F3` to toggle.
 
 Right MFD displays either one of data screens:
 
