@@ -219,6 +219,8 @@ Assuming you've passed the briefing and weapon selection.
 
 - Retract flaps by pressing `9`. You no longer need extra lift.
 
+- If in night mission, enable `FLIR` by pressing `F6` - this will enable 
+
 - Don't chase gauges, instead wait a few seconds after you roll left/right, pitch up/down, change the throttle, the flaps or the brakes to see the result.
 
 - In order to fly straight, make sure the Flight Path Indicator on the right side of the HUD rests on the horizon.
