@@ -65,6 +65,8 @@ One F-117 was lost to enemy action. It was shot down during a mission against th
 
 - `MFD` - Multi-functional display in the cockpit
 
+- `INS` - Inertial Navigation System
+
 ## Resources
 
 - http://www.pbs.org/wgbh/pages/frontline/gulf/weapons/stealth.html
@@ -177,13 +179,19 @@ Right MFD displays either one of data screens:
 
 Assuming you've passed the briefing and weapon selection.
 
+- Extend Flaps by pressing `9`. Flaps give you more lift during takeoff.
+
 - If taking off from aerodrome just increase the throttle by pressing `SHIFT +`, if taking off from aircraft carrier, press `0` to activate catapult,  increase throttle by pressing `SHIFT +` and release catapult by pressing `0` once again
+
+- Once reached 200 knots, pull down by pressing down arrow key. A bar on speed scale on the left side of the HUD will gradually drop down. This is the Stall Speed Indicator. When the Stall Speed Indicator bar drops below the center tick on the scale your plane is past stall speed and you're travelling fast enough to climb into the sky.
+
+  Once you're flying more than 10 knots (kts) faster than stall speed, pull back to point your nose skyward. Don't climb so steeply you lose sight of the horizon because you may stall. 
 
 - If needed, `ALT + P` will pause the game
 
-- Once reached 200 knots, pull down by pressing down arrow key
-
 - If in training mission, you can quickly move you plane around by pressing `ALT + h/j/k/u` and resupply/rearm by pressing `ALT + R`
+
+- Retract landing gear by pressing `6`. Don't leave the gear down - high speeds can rip it off.
 
 - Activate autopilot by pressing `7`
 
