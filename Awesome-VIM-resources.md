@@ -1,4 +1,4 @@
-# Awesome VIM tutorials
+## Tutorials
 
 - Great short presentation video footage full of great tips and suggestions
 
