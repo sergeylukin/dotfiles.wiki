@@ -1,3 +1,5 @@
+https://github.com/davidpiegza/Graph-Visualization
+
 https://davidpiegza.github.io/Graph-Visualization/index.html
 
 https://github.com/pablomarle/networkmaps
@@ -6,3 +8,14 @@ https://threejs.org/examples/?q=map#misc_controls_map
 
 for sale
 https://cloud.watch/
+
+
+https://modelviewer.dev/editor/
+
+https://dev.to/pahund/drawing-a-mind-map-with-three-js-and-react-for-real-this-time-nuffshell-coding-diary-part-iii-1cj1
+
+
+
+3d visualization
+https://www.youtube.com/watch?v=JsEm-CDj4qM
+
