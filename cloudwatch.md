@@ -19,3 +19,6 @@ https://dev.to/pahund/drawing-a-mind-map-with-three-js-and-react-for-real-this-t
 3d visualization
 https://www.youtube.com/watch?v=JsEm-CDj4qM
 
+
+
+https://www.youtube.com/watch?v=oDpdaXt0HQI
