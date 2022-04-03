@@ -22,3 +22,7 @@ https://www.youtube.com/watch?v=JsEm-CDj4qM
 
 
 https://www.youtube.com/watch?v=oDpdaXt0HQI
+
+
+
+https://graphviz.org/Gallery/undirected/gd_1994_2007.html
