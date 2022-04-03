@@ -49,3 +49,6 @@ https://www.kitware.com/commercial/?utm_source=paraview-website&utm_medium=homep
 https://ntnuopen.ntnu.no/ntnu-xmlui/bitstream/handle/11250/2617886/no.ntnu%3Ainspera%3A2326727.pdf?sequence=1&isAllowed=y
 
 https://www.tensorflow.org/
+
+
+https://www.nupsys.com/videos.html
