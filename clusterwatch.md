@@ -2,6 +2,8 @@ https://github.com/davidpiegza/Graph-Visualization
 
 https://www.acsl.co.jp/special.php
 
+https://deepnote.com/@deepnote/3D-network-visualisations-using-plotly-oYxeN6UXSye_3h_ulKV2Dw
+
 https://davidpiegza.github.io/Graph-Visualization/index.html
 
 https://github.com/pablomarle/networkmaps
