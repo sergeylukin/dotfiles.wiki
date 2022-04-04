@@ -68,3 +68,6 @@ https://stars.chromeexperiments.com/
 http://anvaka.github.io/ngraph/examples/three.js/UFL/index.html?z=700&t=20
 
 https://www.youtube.com/watch?v=h_arRCf73Kg
+
+
+https://youtu.be/6HMUuhQonOs?t=362
