@@ -73,3 +73,16 @@ https://www.youtube.com/watch?v=h_arRCf73Kg
 https://youtu.be/6HMUuhQonOs?t=362
 
 https://www.glowbox.io/work/3d-network-visualization/
+
+https://apps.cytoscape.org/apps/cy3d
+
+https://www.researchgate.net/figure/A-comparison-between-available-3D-network-visualization-tools_tbl1_258512089
+
+https://towardsdatascience.com/how-to-visualize-interactive-3d-network-with-python-plotly-4ef6989d83cc
+
+https://academic.oup.com/nar/article/49/W1/W36/6246395
+
+
+https://neo4j.com/developer-blog/visualizing-graphs-in-3d-with-webgl/
+
+http://erepository.uonbi.ac.ke/bitstream/handle/11295/58754/3D%20Visualization%20Program%20For%20Executable%20Code%20Analysis.pdf?sequence=3
