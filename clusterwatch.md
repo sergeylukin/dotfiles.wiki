@@ -52,3 +52,11 @@ https://www.tensorflow.org/
 
 
 https://www.nupsys.com/videos.html
+
+
+https://spline.design/
+
+
+https://www.youtube.com/watch?v=a0fyj4vPSCg
+
+
