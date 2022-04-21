@@ -1,3 +1,6 @@
+https://www.fugue.co/resource-visualizer?hsCtaTracking=3e00e667-c13b-4144-be42-8f3fcb8ad4e1%7Ca5d69b48-0048-4a5e-aedb-ab54335f6a08
+
+
 https://www.cloudyali.io/
 
 
