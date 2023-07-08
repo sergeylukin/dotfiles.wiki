@@ -1,1 +1,2 @@
 - paste without formatting: `SHIFT` + `Option` + `CMD` + `v`
+- `traceroute domain.com`
