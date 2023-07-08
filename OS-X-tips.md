@@ -1,0 +1,1 @@
+- paste without formatting: `SHIFT` + `Option` + `CMD` + `v`
