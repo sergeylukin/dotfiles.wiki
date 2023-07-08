@@ -1,2 +1,3 @@
 - paste without formatting: `SHIFT` + `Option` + `CMD` + `v`
 - `traceroute domain.com`
+- `leave 1234` set alarm
